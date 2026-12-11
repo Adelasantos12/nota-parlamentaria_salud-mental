@@ -18,3 +18,10 @@
 .scroll-people .notes>[data-key]{min-height:clamp(138px,22vh,216px);margin:0;padding:12px 15px 16px 18px;border-left:2px solid #b7c3b7}
 .scroll-people .notes>.selected-step{border-left:4px solid var(--teal);padding-left:16px;background:linear-gradient(90deg,#d8e3d8,transparent)}
 .scroll-people .notes p{margin-top:0}
+
+.byline{margin:0 0 18px;font-size:13px;line-height:1.48;color:#3d514a}
+.budget-explorer .choices{margin:0 0 19px}.budget-explorer .money-unit{margin:5px 0 10px}
+.budget-rows{margin:10px 0 14px}.budget-rows>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;padding:9px 0;border-top:1px solid #bdc2b5}
+.budget-rows dt{font-size:14px;line-height:1.35}.budget-rows dd{margin:0;color:#264f55;font:clamp(20px,2.2vw,31px)/1.05 var(--serif);font-variant-numeric:tabular-nums;letter-spacing:-.045em}.budget-rows dt small{font-size:11px;margin-top:3px}
+.budget-note{font-size:14px;line-height:1.46;margin:12px 0}.budget-total{font:clamp(39px,4.8vw,62px)/1.15 var(--serif);display:block;margin:13px 0;color:#254f55}.budget-total small{font:13px var(--sans)}
+.closing .budget-explorer small,.closing .budget-explorer small a{color:#3b5550}.closing .story details{border-color:#82938d}.closing .story details small{color:#eee4c8}

@@ -1,8 +1,19 @@
-﻿ejercicio,anexo,ramo,programa,accion,aprobado_mxn,alcance,fuente_id
-2026,17,12,E032,Asignación del programa en el anexo de juventud,921231225,Programa dentro del anexo,DOF2026
-2027,17,12,E032,Prevención y cuidado de salud mental y adicciones en adolescentes,2178476327,Programa dentro del anexo,rPEF2027
-2027,19,12,E032,"Promoción, atención primaria de salud mental y prevención de adicciones",673712702,Acción transversal,rPEF2027
-2027,13,12,E032,Contención para mujeres o familias sobrevivientes de violencia,15556418,Acción transversal,rPEF2027
-2027,13,12,E032,Consultas de salud mental y adicciones para mujeres,15556418,Acción transversal,rPEF2027
-2027,13,12,E031,Detección y canalización de mujeres en situación de violencia,4145445,Acción intersectorial,rPEF2027
-2027,13,54,U012,Atención integral en refugios para mujeres en riesgo feminicida y sus hijas e hijos,518442064,Acción intersectorial,rPEF2027
+﻿ejercicio,anexo,ramo,programa,accion,aprobado_mxn,alcance,fuente_id,id
+2026,17,12,E032,Asignación del programa en el anexo de juventud,921231225,Programa dentro del anexo,DOF2026,juv26
+2027,17,12,E032,Prevención y cuidado de salud mental y adicciones en adolescentes,2178476327,Programa dentro del anexo,rPEF2027,juv27
+2027,19,12,E032,"Promoción, atención primaria de salud mental y prevención de adicciones",673712702,Acción transversal,rPEF2027,primaria
+2027,13,12,E032,Contención para mujeres o familias sobrevivientes de violencia,15556418,Acción transversal,rPEF2027,contencion
+2027,13,12,E032,Consultas de salud mental y adicciones para mujeres,15556418,Acción transversal,rPEF2027,consultas
+2027,13,12,E031,Detección y canalización de mujeres en situación de violencia,4145445,Acción intersectorial,rPEF2027,canalizacion
+2027,13,54,U012,Atención integral en refugios para mujeres en riesgo feminicida y sus hijas e hijos,518442064,Acción intersectorial,rPEF2027,refugios
+2027,19,12,E032,Prevención de adicciones en adolescentes de 12 a 17 años,289920663,Acción transversal,rPEF2027,prev-adol
+2027,19,12,E032,Prevención en salud mental y adicciones para población de 6 a 11 años y de 18 años en adelante,289920663,Acción transversal,rPEF2027,prev-otros
+2027,19,12,E032,Tratamiento especializado de adicciones para quienes lo requieren,289920663,Acción transversal,rPEF2027,especializada
+2027,19,ISSSTE,E072,Programa Integral de Salud Mental,295018478,Acción transversal,rPEF2027,issste
+2027,19,56,E031,"IMSS-Bienestar: oportunidad de atención de salud mental, comportamiento suicida y adicciones en los tres niveles durante el curso de vida",33000000000,Acción transversal del programa general de servicios de atención a la salud,rPEF2027,imssb
+2027,19,12,P029,"Política en Salud Materna Sexual y Reproductiva: oportunidad de atención de salud mental, comportamiento suicida y adicciones en tres niveles",1292355458,Acción transversal,rPEF2027,materna
+2027,19,12,P028,Promoción y atención de la salud mental y prevención de adicciones,8801756,Acción transversal,rPEF2027,promocion
+2027,12,12,Q008,Proyectos de investigación en salud mental en colaboración,160682547,Acción transversal,rPEF2027,investigacion
+2027,10,12,P028,Promoción de salud mental y prevención de adicciones en pueblos y comunidades indígenas,114740175,Acción transversal,rPEF2027,pueblos
+2027,10,12,E032,Prevención y cuidado en adolescentes. Coincide en monto y acción con el anexo 17,2178476327,Acción transversal,rPEF2027,repetida
+2027,13,11,E023,Sesiones de terapia psicológica a mujeres inscritas en educación superior,310328,Acción transversal,rPEF2027,estudiantes
