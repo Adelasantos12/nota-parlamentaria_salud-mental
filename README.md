@@ -1,17 +1,15 @@
-# Salud mental en México
+# ¿Cómo se siente México?
 
-Nota parlamentaria digital sobre salud mental, condiciones de vida y protección jurídica. Corte documental: 11 de diciembre de 2026.
+[Leer la presentación interactiva](https://adelasantos12.github.io/nota-parlamentaria_salud-mental/). Nota parlamentaria con corte documental al 11 de diciembre de 2026.
 
-## Leer la nota
+La lectura comienza con la satisfacción con la vida y explora síntomas, atención, mortalidad y condiciones de vida. Las siguientes escenas comparan países, presentan orientaciones de la OMS y la OPS y explican derechos, servicios y partidas del PEF 2027.
 
-Abra `index.html` en el navegador. El archivo es autónomo y funciona sin instalar dependencias. Los gráficos permiten consultar tasas por entidad, indicadores regionales y una serie histórica. Cada cifra incluye fuente y periodo de referencia.
+El botón **Presentar** muestra una escena a la vez. Las flechas del teclado permiten avanzar o retroceder y Escape devuelve a la lectura continua. Las gráficas muestran fuentes y poblaciones de referencia. La ilustración de portada es editorial. En la gráfica de cien, cada figura representa aproximadamente un punto porcentual.
 
-## Material editorial y datos
+## Editar y reproducir
 
-- `data/indicadores.csv` contiene las observaciones con territorio, población, unidad, fuente e intervalos de confianza cuando se transcribieron.
-- `data/presupuesto.csv` presenta los renglones aprobados del PEF dentro de cada anexo. No deben sumarse para construir un total nacional.
-- `data/fuentes.csv` contiene las referencias, ligas y localizadores.
-- `data/glosario.json` reúne las orientaciones internacionales y su lectura legislativa para México.
-- `src/articulo.html` contiene el texto editorial. `src/estilo.css` y `src/lector.js` controlan la presentación y las consultas.
+Las bases y el catálogo de referencias están en `data/`. Los CSV distinguen año, población, territorio y unidad. El glosario completo se conserva en `data/glosario.json`. Los anexos transversales del PEF pueden contener partidas coincidentes.
 
-Para regenerar la publicación después de modificar el texto o los datos, ejecute `python3 build.py` desde la raíz. El resultado es un HTML estático compatible con GitHub Pages. Las recomendaciones técnicas y las experiencias extranjeras se distinguen de los derechos vigentes en México.
+El texto está en `src/articulo.html`, los estilos en `src/estilo.css`, las interacciones en `src/lector.js` y las figuras originales en `src/figuras.py`. Al ejecutar `python3 build.py` se genera `index.html`. El archivo contiene las gráficas y funciona sin conexión. Los enlaces a las fuentes requieren acceso a internet.
+
+La rama editorial es `main`. GitHub Pages sirve el mismo contenido desde `gh-pages`.
