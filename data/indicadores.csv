@@ -1,0 +1,175 @@
+﻿indicador,periodo,territorio,poblacion,valor,unidad,ic95_inf,ic95_sup,fuente_id,localizador
+"Mortalidad por suicidio, tasa bruta",2016,México,Total,5.2,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2017,México,Total,5.3,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2018,México,Total,5.4,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2019,México,Total,5.7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2020,México,Total,6.2,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2021,México,Total,6.6,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2022,México,Total,6.4,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2023,México,Total,7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2024,México,Total,7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2025,México,Total,6.9,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2016,México,Mujeres,1.9,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2017,México,Mujeres,1.9,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2018,México,Mujeres,2,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2019,México,Mujeres,2,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2020,México,Mujeres,2.2,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2021,México,Mujeres,2.4,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2022,México,Mujeres,2.3,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2023,México,Mujeres,2.7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2024,México,Mujeres,2.6,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2025,México,Mujeres,2.7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2016,México,Hombres,8.6,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2017,México,Hombres,8.7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2018,México,Hombres,9,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2019,México,Hombres,9.5,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2020,México,Hombres,10.5,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2021,México,Hombres,11,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2022,México,Hombres,10.7,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2023,México,Hombres,11.6,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2024,México,Hombres,11.5,por 100 000,,,redr,Gráfica 32
+"Mortalidad por suicidio, tasa bruta",2025,México,Hombres,11.3,por 100 000,,,redr,Gráfica 32
+"Mortalidad estatal por suicidio, bruta",2025,Guerrero,Residentes,1.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Guerrero,Residentes,1.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Chiapas,Residentes,4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Chiapas,Residentes,4.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Sinaloa,Residentes,4.2,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Sinaloa,Residentes,4.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Ciudad de México,Residentes,4.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Ciudad de México,Residentes,4.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Colima,Residentes,5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Colima,Residentes,4.9,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Hidalgo,Residentes,5.1,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Hidalgo,Residentes,5.2,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Morelos,Residentes,5.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Morelos,Residentes,5.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Veracruz de Ignacio de la Llave,Residentes,5.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Veracruz de Ignacio de la Llave,Residentes,5.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Nuevo León,Residentes,5.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Nuevo León,Residentes,5.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Campeche,Residentes,5.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Campeche,Residentes,5.7,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Baja California Sur,Residentes,5.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Baja California Sur,Residentes,5.7,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Tamaulipas,Residentes,5.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Tamaulipas,Residentes,5.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Baja California,Residentes,5.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Baja California,Residentes,5.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Oaxaca,Residentes,5.9,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Oaxaca,Residentes,6.2,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Puebla,Residentes,6.2,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Puebla,Residentes,6.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Durango,Residentes,6.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Durango,Residentes,6.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Tlaxcala,Residentes,6.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Tlaxcala,Residentes,6.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Michoacán de Ocampo,Residentes,6.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Michoacán de Ocampo,Residentes,7,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Nayarit,Residentes,7,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Nayarit,Residentes,7.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Zacatecas,Residentes,7.2,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Zacatecas,Residentes,7.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Estado de México,Residentes,7.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Estado de México,Residentes,7.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Tabasco,Residentes,7.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Tabasco,Residentes,7.7,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Sonora,Residentes,7.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Sonora,Residentes,7.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Jalisco,Residentes,8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Jalisco,Residentes,8.1,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Guanajuato,Residentes,8.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Guanajuato,Residentes,8.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Querétaro,Residentes,8.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Querétaro,Residentes,8.7,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Coahuila de Zaragoza,Residentes,9.1,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Coahuila de Zaragoza,Residentes,9.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,San Luis Potosí,Residentes,9.4,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,San Luis Potosí,Residentes,9.6,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Aguascalientes,Residentes,11.5,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Aguascalientes,Residentes,11.8,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Quintana Roo,Residentes,12.3,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Quintana Roo,Residentes,11.9,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Yucatán,Residentes,13.1,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Yucatán,Residentes,12.9,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, bruta",2025,Chihuahua,Residentes,13.2,por 100 000,,,redr,Gráfica 33
+"Mortalidad estatal por suicidio, estandarizada",2025,Chihuahua,Residentes,14,por 100 000,,,redr,Gráfica 33
+Malestar psicológico,2025,México,"12–65 años, últimos 12 meses",8.1,%,7.6,8.7,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,México,"12–65 años, últimos 12 meses",6.5,%,5.9,7.1,renc,Cuadro 4.20
+Malestar psicológico,2025,Península Norte,"12–65 años, últimos 12 meses",8.7,%,7.4,10.1,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Península Norte,"12–65 años, últimos 12 meses",7.5,%,6.3,9,renc,Cuadro 4.20
+Malestar psicológico,2025,Noroccidental,"12–65 años, últimos 12 meses",7,%,5.9,8.3,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Noroccidental,"12–65 años, últimos 12 meses",7.4,%,6.1,8.9,renc,Cuadro 4.20
+Malestar psicológico,2025,Norcentral,"12–65 años, últimos 12 meses",8.6,%,7,10.7,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Norcentral,"12–65 años, últimos 12 meses",6.5,%,5.3,7.9,renc,Cuadro 4.20
+Malestar psicológico,2025,Nororiental,"12–65 años, últimos 12 meses",7.9,%,6.6,9.6,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Nororiental,"12–65 años, últimos 12 meses",5.9,%,4.8,7.3,renc,Cuadro 4.20
+Malestar psicológico,2025,Occidental,"12–65 años, últimos 12 meses",8.5,%,6.6,10.9,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Occidental,"12–65 años, últimos 12 meses",6.2,%,4.8,8,renc,Cuadro 4.20
+Malestar psicológico,2025,Ciudad de México,"12–65 años, últimos 12 meses",11.6,%,10.1,13.2,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Ciudad de México,"12–65 años, últimos 12 meses",10.9,%,9.3,12.7,renc,Cuadro 4.20
+Malestar psicológico,2025,Centro,"12–65 años, últimos 12 meses",7.6,%,6.4,9,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Centro,"12–65 años, últimos 12 meses",6.7,%,5.3,8.4,renc,Cuadro 4.20
+Malestar psicológico,2025,Centro Sur,"12–65 años, últimos 12 meses",5.7,%,4.8,6.8,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Centro Sur,"12–65 años, últimos 12 meses",4.4,%,3.5,5.5,renc,Cuadro 4.20
+Malestar psicológico,2025,Sur,"12–65 años, últimos 12 meses",10.3,%,8.6,12.3,renc,Cuadro 4.2
+Tratamiento profesional por salud mental,2025,Sur,"12–65 años, últimos 12 meses",5.7,%,4.4,7.4,renc,Cuadro 4.20
+Síntomas depresivos moderados o severos,2023,México,"Total, 20 años o más",14.9,%,13.8,16.2,rens,Cuadro 6.8.1
+Síntomas depresivos moderados o severos,2023,México,"Mujeres, 20 años o más",18.7,%,16.9,20.7,rens,Cuadro 6.8.1
+Síntomas depresivos moderados o severos,2023,México,"Hombres, 20 años o más",10.8,%,9.8,11.9,rens,Cuadro 6.8.1
+Síntomas depresivos moderados o severos,2023,México,"Rural, 20 años o más",18.1,%,14.6,22.2,rens,Cuadro 6.8.1
+Síntomas depresivos moderados o severos,2023,México,"Urbana, 20 años o más",14.1,%,13,15.4,rens,Cuadro 6.8.1
+Cinco o más síntomas depresivos,2012,México,"Mujeres, 50 años o más",41.2,%,,,ENASEM,Apartado de síntomas depresivos
+Cinco o más síntomas depresivos,2024,México,"Mujeres, 50 años o más",33.1,%,,,ENASEM,Apartado de síntomas depresivos
+Cinco o más síntomas depresivos,2012,México,"Hombres, 50 años o más",21.5,%,,,ENASEM,Apartado de síntomas depresivos
+Cinco o más síntomas depresivos,2024,México,"Hombres, 50 años o más",17.1,%,,,ENASEM,Apartado de síntomas depresivos
+Malestar psicológico,2025,México,"Total 12–17 años, últimos 12 meses",10,%,,,ENCres,Cap. 4
+Malestar psicológico,2025,México,"Mujeres 12–17 años, últimos 12 meses",13.2,%,,,ENCres,Cap. 4
+Malestar psicológico,2025,México,"Hombres 12–17 años, últimos 12 meses",6.9,%,,,ENCres,Cap. 4
+Malestar psicológico,2025,México,"Total 18–65 años, últimos 12 meses",7.8,%,,,ENCres,Cap. 4
+Malestar psicológico,2025,México,"Mujeres 12–65 años, últimos 12 meses",10.6,%,,,ENCres,Cap. 4
+Malestar psicológico,2025,México,"Hombres 12–65 años, últimos 12 meses",5.4,%,,,ENCres,Cap. 4
+Ideación suicida,2025,México,"12–17 años, últimos 12 meses",3.3,%,,,ENCres,Cap. 4
+Ideación suicida,2025,México,"12–65 años, últimos 12 meses",1.9,%,,,ENCres,Cap. 4
+Intento de suicidio,2025,México,"12–17 años, últimos 12 meses",1.5,%,,,ENCres,Cap. 4
+Intento de suicidio,2025,México,"12–65 años, últimos 12 meses",0.7,%,,,ENCres,Cap. 4
+"Exposición a violencia física, sexual o emocional",2025,México,"12–17 años, últimos 12 meses",18.1,%,,,ENCres,Cap. 4
+"Exposición a violencia física, sexual o emocional",2025,México,"18–65 años, últimos 12 meses",11.4,%,,,ENCres,Cap. 4
+Consumo excesivo de alcohol en últimos 12 meses,2016,México,12–65 años,33.6,%,,,ENCres,Caps. 1 y 2
+Consumo excesivo de alcohol en últimos 12 meses,2025,México,12–65 años,29.2,%,,,ENCres,Caps. 1 y 2
+Consumo de drogas ilegales alguna vez,2016,México,18–65 años,10.6,%,,,ENCres,Caps. 1 y 2
+Consumo de drogas ilegales alguna vez,2025,México,18–65 años,14.6,%,,,ENCres,Caps. 1 y 2
+Consumo de drogas ilegales en últimos 12 meses,2016,México,18–65 años,2.6,%,,,ENCres,Caps. 1 y 2
+Consumo de drogas ilegales en últimos 12 meses,2025,México,18–65 años,3.0,%,,,ENCres,Caps. 1 y 2
+Personal de salud mental,Atlas 2024,México,Población nacional,12,por 100 000,,,ratlas,"Perfil nacional, personal"
+Psiquiatras,Atlas 2024,México,Población nacional,0.8,por 100 000,,,ratlas,"Perfil nacional, personal"
+Personal de salud mental,Atlas 2024,Chile,Población nacional,27.8,por 100 000,,,AtlasCH,"Perfil nacional, personal"
+Psiquiatras,Atlas 2024,Chile,Población nacional,5.1,por 100 000,,,AtlasCH,"Perfil nacional, personal"
+Personal de salud mental,Atlas 2024,España,Población nacional,31.4,por 100 000,,,AtlasES,"Perfil nacional, personal"
+Psiquiatras,Atlas 2024,España,Población nacional,10.7,por 100 000,,,AtlasES,"Perfil nacional, personal"
+"Mortalidad por suicidio, comparativo OCDE",2023 o próximo,México,Tasa estandarizada,6,por 100 000,,,rmxo,"Nota de país 2025, p. 2"
+"Mortalidad por suicidio, comparativo OCDE",2023 o próximo,Chile,Tasa estandarizada,11,por 100 000,,,OCDEch,"Nota de país 2025, p. 2"
+"Mortalidad por suicidio, comparativo OCDE",2023 o próximo,España,Tasa estandarizada,8,por 100 000,,,OCDEes,"Nota de país 2025, p. 2"
+"Mortalidad por suicidio, comparativo OCDE",2023 o próximo,Promedio OCDE,Tasa estandarizada,11,por 100 000,,,rmxo,"Nota de país 2025, p. 2"
+Más de una hora de ida al trabajo,2025,México,Población ocupada de 30–59 años,11.5,%,,,rEIC25,Lámina 45
+Más de una hora de ida al trabajo,2025,Ciudad de México,Población ocupada de 30–59 años,20.6,%,,,rEIC25,Lámina 45
+Más de una hora de ida al trabajo,2025,Estado de México,Población ocupada de 30–59 años,24.6,%,,,rEIC25,Lámina 45
+Defunciones registradas por suicidio,2025,México,Total,9020,personas,,,redr,P. 32
+Distribución de defunciones por suicidio,2025,México,Hombres,80,%,,,redr,P. 32
+Distribución de defunciones por suicidio,2025,México,15–24 años,24.2,%,,,redr,P. 34
+Distribución de defunciones por suicidio,2025,México,25–34 años,27,%,,,redr,P. 34
+Evaluación de vida,2023–2025,México,Población encuestada,6.972,puntos de 0 a 10,,,rwhr,Figura 7
+Puesto en evaluación de vida,2023–2025,México,Países de la clasificación,12,posición,,,rwhr,Figura 7. Intervalo del puesto 9–24
+Personas con trastornos mentales,2023,Mundo,Todas las edades,1200,"millones, aproximado",,,OMS-mundo,Panorama
+Personas con trastornos de ansiedad,2023,Mundo,Todas las edades,470,millones,,,OMS-mundo,Ansiedad
+Personas con depresión,2023,Mundo,Todas las edades,322,millones,,,OMS-mundo,Depresión
+Variación relativa de la tasa de suicidio,2000–2021,Américas,Tasa estandarizada,17.4,%,,,OPS-suicidio,Informe regional
+Brecha de trabajo doméstico entre mujeres y hombres,2024,México,40 h o más de trabajo para el mercado,12.7,horas semanales,,,renut,Trabajo doméstico
+Centros comunitarios en directorio,2026-01,México,CECOSAMA,343,establecimientos,,,CECOSAMA,P. 2
+Jornadas perdidas por depresión y ansiedad,Estimación anual,Mundo,Población trabajadora,12000,millones de jornadas,,,OMS-trabajo,Impacto mundial
+Presupuesto aprobado · Asignación del programa en el anexo de juventud,2026,México,"Anexo 17, ramo 12, E032",921231225,pesos corrientes,,,DOF2026,Anexo 17
+Presupuesto aprobado · Prevención y cuidado de salud mental y adicciones en adolescentes,2027,México,"Anexo 17, ramo 12, E032",2178476327,pesos corrientes,,,rPEF2027,Anexo 17
+"Presupuesto aprobado · Promoción, atención primaria de salud mental y prevención de adicciones",2027,México,"Anexo 19, ramo 12, E032",673712702,pesos corrientes,,,rPEF2027,Anexo 19
+Presupuesto aprobado · Contención para mujeres o familias sobrevivientes de violencia,2027,México,"Anexo 13, ramo 12, E032",15556418,pesos corrientes,,,rPEF2027,Anexo 13
+Presupuesto aprobado · Consultas de salud mental y adicciones para mujeres,2027,México,"Anexo 13, ramo 12, E032",15556418,pesos corrientes,,,rPEF2027,Anexo 13
+Presupuesto aprobado · Detección y canalización de mujeres en situación de violencia,2027,México,"Anexo 13, ramo 12, E031",4145445,pesos corrientes,,,rPEF2027,Anexo 13
+Presupuesto aprobado · Atención integral en refugios para mujeres en riesgo feminicida y sus hijas e hijos,2027,México,"Anexo 13, ramo 54, U012",518442064,pesos corrientes,,,rPEF2027,Anexo 13

@@ -1,0 +1,227 @@
+[
+  {
+    "grupo": "Derechos y atención en la comunidad",
+    "termino": "Consentimiento y decisiones con apoyo",
+    "naturaleza": "Obligación convencional y orientación técnica",
+    "practica": "Explicar alternativas en formatos comprensibles y ofrecer a la persona el apoyo que elija para decidir. Puede expresar preferencias anticipadas para una futura crisis.",
+    "mexico": "LGS, arts. 74 Ter, frs. II–III, y 75 Bis–Ter. Una reforma podría precisar cómo se recupera la voluntad anticipada cuando interviene otra unidad.",
+    "fuentes": [
+      "CDPD",
+      "apoyos",
+      "rguide"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  },
+  {
+    "grupo": "Derechos y atención en la comunidad",
+    "termino": "Vida independiente y atención comunitaria",
+    "naturaleza": "Obligación convencional y guía de servicios",
+    "practica": "La persona con discapacidad puede elegir dónde y con quién vivir. Una red de atención puede combinar consulta, apoyo a domicilio y asistencia para sostener la vida en comunidad.",
+    "mexico": "LGS, arts. 72 Bis, 73 Bis y 75. ¿Qué institución enlaza a la persona con apoyos de vivienda o cuidados que ella acepte al recibir el alta?",
+    "fuentes": [
+      "CDPD",
+      "rWHOviva"
+    ],
+    "normas": [
+      "rLGS",
+      "rLASoc"
+    ]
+  },
+  {
+    "grupo": "Derechos y atención en la comunidad",
+    "termino": "Atención de crisis con respeto a la persona",
+    "naturaleza": "Guía técnica de la OMS",
+    "practica": "Preparar respuestas de crisis basadas en diálogo, apoyos elegidos y alternativas comunitarias. Procurar que la persona conserve voz en el plan de atención.",
+    "mexico": "LGS, arts. 74 Ter, fr. IV, y 75. Examinar qué alternativa ambulatoria puede ofrecerse, quién la activa y cómo se protege la decisión de la persona.",
+    "fuentes": [
+      "crisis",
+      "rguide"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  },
+  {
+    "grupo": "Derechos y atención en la comunidad",
+    "termino": "Primer nivel con respaldo especializado",
+    "naturaleza": "Guía clínica de la OMS",
+    "practica": "mhGAP orienta al personal no especializado para reconocer y atender problemas prioritarios, derivar cuando corresponda y dar seguimiento con apoyo profesional.",
+    "mexico": "LGS, arts. 73 Bis, frs. VI–VII, y 74. La ley puede definir quién responde por la continuidad. Los protocolos clínicos pueden desarrollar la atención de cada problema.",
+    "fuentes": [
+      "mhGAP"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  },
+  {
+    "grupo": "Prevención y protección en la vida cotidiana",
+    "termino": "Habilidades socioemocionales en la escuela",
+    "naturaleza": "Directriz de la OMS",
+    "practica": "Ofrecer a adolescentes oportunidades de aprender a manejar el estrés, resolver problemas y buscar apoyo. La respuesta escolar puede incluir acompañamiento y un enlace de atención.",
+    "mexico": "Ley General de Educación, arts. 72 y 74. Los lineamientos de básica ya prevén canalización ante acoso. ¿Qué apoyo permite retomar los estudios tras una crisis de otro origen?",
+    "fuentes": [
+      "HAT"
+    ],
+    "normas": [
+      "rLGE",
+      "rSEPBAS"
+    ]
+  },
+  {
+    "grupo": "Prevención y protección en la vida cotidiana",
+    "termino": "Prevención integral del suicidio",
+    "naturaleza": "Guía de implementación de la OMS",
+    "practica": "LIVE LIFE reúne entornos más seguros, comunicación responsable, habilidades socioemocionales en adolescentes e identificación, atención y seguimiento de personas en riesgo.",
+    "mexico": "LGS, art. 73, fr. XI. Precisar la responsabilidad después de una remisión podría complementar el mandato vigente de detectar, atender y prevenir el suicidio.",
+    "fuentes": [
+      "rlive"
+    ],
+    "normas": [
+      "rLGS",
+      "r025"
+    ]
+  },
+  {
+    "grupo": "Prevención y protección en la vida cotidiana",
+    "termino": "Comunicación pública responsable",
+    "naturaleza": "Guía de la OMS para medios",
+    "practica": "Explicar que intervienen varios factores, cuidar la privacidad, incluir fuentes de apoyo y dar espacio a la recuperación. Resulta aplicable a comunicados y materiales escolares.",
+    "mexico": "LGS, art. 73 Ter. Al analizar disposiciones sobre campañas, considerar el lenguaje accesible y la dignidad de las personas. La guía orienta las prácticas editoriales.",
+    "fuentes": [
+      "media"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  },
+  {
+    "grupo": "Prevención y protección en la vida cotidiana",
+    "termino": "Reducción de daños asociados al alcohol",
+    "naturaleza": "Paquete técnico e informe de progreso",
+    "practica": "SAFER reúne medidas sobre disponibilidad, conducción bajo efectos del alcohol, detección y tratamiento, publicidad y precios. Cada medida corresponde a una autoridad distinta.",
+    "mexico": "LGS, art. 308, fr. V. Examinar si la protección de menores alcanza la contratación de publicidad digital dirigida por perfil. Una medida fiscal requeriría otra base jurídica.",
+    "fuentes": [
+      "SAFER",
+      "rsafer"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  },
+  {
+    "grupo": "Trabajo, protección social y financiamiento",
+    "termino": "Prevención de riesgos psicosociales en el trabajo",
+    "naturaleza": "Directrices de la OMS",
+    "practica": "Identificar condiciones de organización que pueden modificarse, como cargas o turnos imprevisibles. La guía contempla intervenciones organizacionales, ajustes y retorno al trabajo.",
+    "mexico": "NOM-035-STPS-2018 y LFT, art. 58. Precisar la posibilidad de solicitar ajustes y obtener una respuesta motivada respetaría las necesidades de los distintos servicios.",
+    "fuentes": [
+      "labor"
+    ],
+    "normas": [
+      "rnom",
+      "rLFT"
+    ]
+  },
+  {
+    "grupo": "Trabajo, protección social y financiamiento",
+    "termino": "Descanso y organización del horario",
+    "naturaleza": "Derecho convencional e informe de la OIT",
+    "practica": "El PIDESC reconoce el descanso y el disfrute del tiempo libre. La OIT estudia cómo la distribución y previsibilidad del horario afectan la conciliación, además de las horas semanales.",
+    "mexico": "LFT, arts. 58, 63 y 64. Para valorar el alcance de una reforma, distinguir horas de trabajo, pausas disponibles y tiempo de traslado, así como el bloque que queda para descansar.",
+    "fuentes": [
+      "PIDESC",
+      "rOIT23"
+    ],
+    "normas": [
+      "rLFT"
+    ]
+  },
+  {
+    "grupo": "Trabajo, protección social y financiamiento",
+    "termino": "Continuidad entre educación, empleo y salud",
+    "naturaleza": "Recomendación del Consejo de la OCDE",
+    "practica": "Facilitar que una persona mantenga su trayectoria educativa o laboral mientras recibe apoyo. Coordinar a quien identifica la necesidad con quien puede atenderla.",
+    "mexico": "LGS, arts. 72 Bis y 74, y Ley General de Educación, art. 72. Una pregunta legislativa es qué ajustes temporales puede acordar un plantel con el estudiante que regresa.",
+    "fuentes": [
+      "roecd"
+    ],
+    "normas": [
+      "rLGS",
+      "rLGE"
+    ]
+  },
+  {
+    "grupo": "Trabajo, protección social y financiamiento",
+    "termino": "Financiamiento y equidad territorial",
+    "naturaleza": "Estrategia regional y agenda de la OPS",
+    "practica": "Dar prioridad a la salud mental en los presupuestos y acercar servicios comunitarios a poblaciones con barreras de acceso. Distinguir la existencia de una unidad de su capacidad de recibir pacientes.",
+    "mexico": "LGS, arts. 72 y 73 Bis. El costo de un derecho a la continuidad puede estimarse por población elegible y capacidad territorial. El PEF permite identificar asignaciones etiquetadas.",
+    "fuentes": [
+      "OPS-estrategia",
+      "rpaho"
+    ],
+    "normas": [
+      "rLGS",
+      "rPEF2027"
+    ]
+  },
+  {
+    "grupo": "Experiencias comparadas para el trabajo legislativo",
+    "termino": "Garantía de oportunidad · Chile",
+    "naturaleza": "Garantía sanitaria extranjera",
+    "practica": "Para depresión diagnosticada en personas de 15 años o más, el régimen GES prevé tratamiento inmediato y consulta especializada dentro de 30 días desde la derivación, conforme a criterios técnicos.",
+    "mexico": "LGS, art. 74. El caso permite estudiar qué prestación activaría un plazo en México, a quién obligaría y qué ocurriría si la primera unidad carece de cupo.",
+    "fuentes": [
+      "GES"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  },
+  {
+    "grupo": "Experiencias comparadas para el trabajo legislativo",
+    "termino": "Red territorial de servicios · Perú",
+    "naturaleza": "Ley extranjera y práctica institucional",
+    "practica": "La Ley 30947 sitúa la atención en la comunidad. El Ministerio de Salud articula centros comunitarios, unidades en hospitales generales y hogares protegidos para distintas necesidades.",
+    "mexico": "LGS, arts. 73 Bis–75, y Ley de Asistencia Social, art. 12. Examinar si el egreso tiene un enlace claro con los apoyos sociales que la persona decida utilizar.",
+    "fuentes": [
+      "PeruLey",
+      "PeruRed"
+    ],
+    "normas": [
+      "rLGS",
+      "rLASoc"
+    ]
+  },
+  {
+    "grupo": "Experiencias comparadas para el trabajo legislativo",
+    "termino": "Salud mental y trabajo · España",
+    "naturaleza": "Plan de acción nacional",
+    "practica": "El Plan de Acción 2025–2027 incluye la salud mental en el trabajo, la atención comunitaria y la calidad de la prescripción. La coordinación sanitaria y laboral forma parte de su diseño.",
+    "mexico": "LFT, art. 58, y NOM-035. El referente sirve para estudiar la previsibilidad de los turnos y la reincorporación laboral. La adaptación exige atender al régimen de trabajo aplicable.",
+    "fuentes": [
+      "EspPlan"
+    ],
+    "normas": [
+      "rLFT",
+      "rnom"
+    ]
+  },
+  {
+    "grupo": "Experiencias comparadas para el trabajo legislativo",
+    "termino": "Revisión legislativa participativa · UNITE",
+    "naturaleza": "Cooperación parlamentaria",
+    "practica": "Su Mental Health Policy Desk, lanzado en septiembre de 2025, apoya la revisión y redacción de normas en países africanos de lengua portuguesa con participación de actores nacionales.",
+    "mexico": "Aplicar el método a la LGS y a las leyes sectoriales permite identificar el artículo que ya protege un derecho, la persona titular y el efecto adicional que tendría una reforma.",
+    "fuentes": [
+      "runite",
+      "rguide"
+    ],
+    "normas": [
+      "rLGS"
+    ]
+  }
+]
