@@ -2,7 +2,7 @@
 
 [Leer la presentación interactiva](https://adelasantos12.github.io/nota-parlamentaria_salud-mental/). Nota parlamentaria con corte documental al 11 de diciembre de 2026.
 
-Elaboró **Adela B. Santos Domínguez**, Investigadora A. Producto elaborado para el Centro de Estudios de Derecho e Investigaciones Parlamentarias (CEDIP).
+Elaboró **Adela B. Santos Domínguez**, Investigadora A. Supervisó **Martín García Osorio**, director de Estudios de Constitucionalidad. Producto elaborado para el Centro de Estudios de Derecho e Investigaciones Parlamentarias (CEDIP).
 
 La lectura comienza con la satisfacción con la vida y explora síntomas, atención, mortalidad y condiciones de vida. Las siguientes escenas comparan países, presentan orientaciones de la OMS y la OPS y explican derechos, servicios y partidas del PEF 2027.
 
